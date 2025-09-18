@@ -1,0 +1,1033 @@
+@media (min-width: 320px) and (max-width: 576px) {
+  .form {
+    display: block;
+  }
+  .nav-item a {
+    padding: 6px 0;
+    margin: 0px 11px 0 15px;
+  }
+  #benner .banner-wrepper {
+    display: block;
+    padding: 8rem 0 5rem;
+  }
+  #benner .banner-wrepper .left {
+    max-width: 100%;
+  }
+  #benner .banner-wrepper .left h1 {
+    font-size: 36px;
+    margin: 0 0 24px;
+  }
+  #benner .banner-wrepper .left h4 {
+    font-size: 19px;
+    margin: 0 0 17px;
+  }
+  #benner .banner-wrepper .left p {
+    font-size: 14px;
+    margin: 0px 0 17px;
+    font-weight: 600;
+  }
+  #benner .banner-wrepper .left .btn-prim {
+    padding: 5px 9px;
+    font-size: 15px;
+  }
+  #benner .banner-wrepper .right img {
+    width: 100%;
+    margin-top: 20px;
+  }
+  .elevate-wrepper {
+    display: block;
+  }
+  .elevate-wrepper .left {
+    width: 100%;
+  }
+  .elevate-wrepper .left h3 {
+    font-size: 23px;
+    padding: 0px;
+  }
+  .elevate-wrepper .left p {
+    font-size: 15px;
+    padding: 0px;
+  }
+  .elevate-wrepper .left .item {
+    grid-template-columns: auto;
+  }
+  .elevate-wrepper .left .btn-prim {
+    padding: 8px 5px;
+    font-size: 17px;
+    margin: 25px 0;
+  }
+  .elevate-wrepper .right img {
+    width: 100%;
+  }
+  .Empowering-wrepper {
+    display: block;
+  }
+  .Empowering-wrepper .left {
+    width: 100%;
+  }
+  .Empowering-wrepper .left img {
+    width: 100%;
+  }
+  .Empowering-wrepper .left .text-atea {
+    top: 8rem;
+    padding: 32px;
+  }
+  .Empowering-wrepper .right {
+    width: 100%;
+    padding: 20px 10px;
+  }
+  .Empowering-wrepper .right .box-item {
+    grid-template-columns: auto;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(1) {
+    border-bottom: 1px solid white;
+    border-right: none;
+  }
+
+  .Empowering-wrepper .right .box-item .box-area:nth-child(2) {
+    border-left: none;
+    border-bottom: 1px solid white;
+    border-right: none;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(3) {
+    border-bottom: 1px solid white;
+    border-left: none;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(4) {
+    border-top: 1px solid white;
+    border-right: none;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(5) {
+    border-top: 1px solid white;
+    border-left: none;
+    border-right: none;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(6) {
+    border-top: 1px solid white;
+    border-left: none;
+    text-align: center;
+  }
+  .heading-area h2 {
+    font-size: 25px;
+    margin: 0 0 13px;
+  }
+  #Services .Services-wrepper .box-area {
+    grid-template-columns: auto;
+  }
+  #talkNumbers .talkNumbers-wrepper {
+    display: block;
+  }
+  #talkNumbers .talkNumbers-wrepper .left {
+    width: 100%;
+    padding: 20px 14px;
+  }
+  #talkNumbers .talkNumbers-wrepper .left h3 {
+    font-size: 31px;
+  }
+  #talkNumbers .talkNumbers-wrepper .left h4 {
+    font-size: 18px;
+  }
+  #talkNumbers .talkNumbers-wrepper .left p {
+    font-size: 15px;
+    margin: 0 0 16px;
+  }
+  .talkNumbers-wrepper .left .chack-count {
+    display: block;
+  }
+  #talkNumbers .talkNumbers-wrepper .right {
+    padding: 18px;
+    width: 100%;
+  }
+  #talkNumbers .talkNumbers-wrepper .right h3 {
+    font-size: 23px;
+    margin: 27px 0;
+  }
+  #talkNumbers .talkNumbers-wrepper .right h6 {
+    font-size: 13px;
+  }
+  .Testimonial-wrepper .terminal-box {
+    grid-template-columns: auto;
+  }
+  .form-column-wrepper {
+    display: block;
+    align-items: center;
+    gap: 0px;
+    padding: 0px;
+  }
+  .form-column-wrepper .left {
+    width: 100%;
+  }
+  .form-column-wrepper .left form {
+    background: #e60000;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px black;
+  }
+  .form-column-wrepper .left .capcha-area .captcha #chapcha {
+    background: white;
+    width: 118px;
+    font-size: 15px;
+  }
+  .form-column-wrepper .left .capcha-area .captcha-inp label {
+    font-size: 15px;
+  }
+  .form-column-wrepper .left .capcha-area .captcha-inp input {
+    padding: 9px 6px;
+    font-size: 15px;
+    margin-left: 6px;
+    width: 100%;
+  }
+  .form-column-wrepper .left .btn-prim {
+    padding: 7px 0;
+    font-size: 17px;
+  }
+  .form-column-wrepper .right {
+    width: 100%;
+    padding: 30px 0;
+  }
+  .form-column-wrepper .right h2 {
+    font-size: 27px;
+    margin-bottom: 27px;
+  }
+  .form-column-wrepper .right p {
+    font-size: 15px;
+    font-weight: 600;
+  }
+  #Blog .Blog-wrepper .item-wrepper {
+    grid-template-columns: auto;
+  }
+  #Blog .Blog-wrepper .left .box-item p {
+    font-size: 16px;
+  }
+  #Blog .Blog-wrepper .right {
+    display: block;
+  }
+  .business {
+    padding: 18px 0;
+  }
+  .heading-area h2 {
+    font-size: 20px;
+  }
+  .Business-wrepper .text-area {
+    display: block;
+  }
+  .Business-wrepper .text-area .left {
+    width: 100%;
+  }
+  .text-area .left .dropdown .btn-secondary {
+    padding: 12px 0;
+    width: 100%;
+    font-size: 12px;
+  }
+  .Business-wrepper .text-area .right {
+    width: 100%;
+    padding: 11px;
+  }
+  .Business-wrepper .text-area .right .learn2 {
+    margin-top: 14px;
+    padding: 7px 8px;
+    font-size: 15px;
+  }
+  #client .client-logo {
+    gap: 10px;
+    grid-template-columns: auto auto auto auto;
+  }
+  #client .client-logo .client-logo-box {
+    width: auto;
+    height: auto;
+    background: cadetblue;
+    filter: grayscale(100%);
+  }
+  footer .footer-wrepper {
+    display: block;
+  }
+  footer .footer-wrepper .ftr-box {
+    width: 100%;
+  }
+  footer .footer-wrepper .right {
+    width: 100%;
+  }
+  footer .footer-wrepper .ftrright {
+    display: block;
+  }
+  footer .Quick {
+    margin: 20px 0;
+  }
+  footer .icon i {
+    font-size: 16px;
+    width: 35px;
+  }
+  footer .bacftr h4 {
+    padding: 10px 0;
+    font-size: 15px;
+  }
+}
+@media (min-width: 577px) and (max-width: 766px) {
+  .form {
+    display: block;
+  }
+  .nav-item a {
+    padding: 6px 0;
+    margin: 0px 11px 0 15px;
+  }
+  #benner .banner-wrepper {
+    display: block;
+    padding: 8rem 0 5rem;
+  }
+  #benner .banner-wrepper .left {
+    max-width: 100%;
+  }
+  #benner .banner-wrepper .left h1 {
+    font-size: 36px;
+    margin: 0 0 24px;
+  }
+  #benner .banner-wrepper .left h4 {
+    font-size: 19px;
+    margin: 0 0 17px;
+  }
+  #benner .banner-wrepper .left p {
+    font-size: 14px;
+    margin: 0px 0 17px;
+    font-weight: 600;
+  }
+  #benner .banner-wrepper .left .btn-prim {
+    padding: 5px 9px;
+    font-size: 15px;
+  }
+  #benner .banner-wrepper .right img {
+    width: 100%;
+    margin-top: 20px;
+  }
+  .elevate-wrepper {
+    display: block;
+  }
+  .elevate-wrepper .left {
+    width: 100%;
+  }
+  .elevate-wrepper .left h3 {
+    font-size: 25px;
+    padding: 0px;
+  }
+  .elevate-wrepper .left p {
+    font-size: 15px;
+    padding: 0px;
+  }
+  .elevate-wrepper .left .item {
+    grid-template-columns: auto auto;
+  }
+  .elevate-wrepper .left .btn-prim {
+    padding: 8px 5px;
+    font-size: 17px;
+    margin: 25px 0;
+  }
+  .elevate-wrepper .right img {
+    width: 100%;
+  }
+  .Empowering-wrepper {
+    display: block;
+  }
+  .Empowering-wrepper .left {
+    width: 100%;
+  }
+  .Empowering-wrepper .left img {
+    width: 100%;
+  }
+  .Empowering-wrepper .left .text-atea {
+    top: 8rem;
+    padding: 32px;
+  }
+  .Empowering-wrepper .right {
+    width: 100%;
+    padding: 20px 10px;
+  }
+  .Empowering-wrepper .right .box-item {
+    grid-template-columns: auto auto;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(1) {
+    border-bottom: 1px solid white;
+    border-right: 1px solid white;
+  }
+
+  .Empowering-wrepper .right .box-item .box-area:nth-child(2) {
+    border-left: 1px solid white;
+    border-bottom: 1px solid white;
+    border-right: none;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(3) {
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    border-right: 1px solid white;
+    border-left: none;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(4) {
+    border-top: 1px solid white;
+    border-left: 1px solid white;
+    border-right: none;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(5) {
+    border-top: 1px solid white;
+    border-left: none;
+    border-right: 1px solid white;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(6) {
+    border-top: 1px solid white;
+    border-left: 1px solid white;
+    text-align: center;
+  }
+  .heading-area h2 {
+    font-size: 25px;
+    margin: 0 0 13px;
+  }
+  #Services .Services-wrepper .box-area {
+    grid-template-columns: auto auto;
+  }
+  #talkNumbers .talkNumbers-wrepper {
+    display: block;
+  }
+  #talkNumbers .talkNumbers-wrepper .left {
+    width: 100%;
+    padding: 20px 14px;
+  }
+  #talkNumbers .talkNumbers-wrepper .left h3 {
+    font-size: 31px;
+  }
+  #talkNumbers .talkNumbers-wrepper .left h4 {
+    font-size: 18px;
+  }
+  #talkNumbers .talkNumbers-wrepper .left p {
+    font-size: 15px;
+    margin: 0 0 16px;
+  }
+  .talkNumbers-wrepper .left .chack-count {
+    display: flex;
+  }
+  #talkNumbers .talkNumbers-wrepper .left .chack-count .chack-box .chack {
+    padding:0;
+}
+  #talkNumbers .talkNumbers-wrepper .right {
+    padding: 18px;
+    width: 100%;
+  }
+  #talkNumbers .talkNumbers-wrepper .right h3 {
+    font-size: 35px;
+    margin: 27px 0;
+  }
+  #talkNumbers .talkNumbers-wrepper .right h6 {
+    font-size: 15px;
+  }
+  .Testimonial-wrepper .terminal-box {
+    grid-template-columns: auto;
+  }
+  .form-column-wrepper {
+    display: block;
+    align-items: center;
+    gap: 0px;
+    padding: 0px;
+  }
+  .form-column-wrepper .left {
+    width: 100%;
+  }
+  .form-column-wrepper .left form {
+    background: #e60000;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px black;
+  }
+  .form-column-wrepper .left .capcha-area .captcha #chapcha {
+    background: white;
+    width: 150px;
+    font-size: 15px;
+  }
+  .form-column-wrepper .left .capcha-area .captcha-inp label {
+    font-size: 15px;
+  }
+  .form-column-wrepper .left .capcha-area .captcha-inp input {
+    padding: 11px 8px;
+    font-size: 15px;
+    margin-left: 6px;
+    width: 100%;
+  }
+  .form-column-wrepper .left .btn-prim {
+    padding: 7px 0;
+    font-size: 17px;
+  }
+  .form-column-wrepper .right {
+    width: 100%;
+    padding: 30px 0;
+  }
+  
+  .form-column-wrepper .right h2 {
+    font-size: 30px;
+    margin-bottom: 27px;
+  }
+  .form-column-wrepper .right p {
+    font-size: 16px;
+    font-weight: 600;
+  }
+  #Blog .Blog-wrepper .item-wrepper {
+    grid-template-columns: auto;
+  }
+  #Blog .Blog-wrepper .left .box-item p {
+    font-size: 16px;
+  }
+  #Blog .Blog-wrepper .right {
+    display: grid;
+  }
+  .business {
+    padding: 18px 0;
+  }
+  .heading-area h2 {
+    font-size: 24px;
+  }
+  .Business-wrepper .text-area {
+    display: block;
+  }
+  .Business-wrepper .text-area .left {
+    width: 100%;
+  }
+  .text-area .left .dropdown .btn-secondary {
+    padding: 12px 0;
+    width: 100%;
+    font-size: 23px;
+  }
+  .Business-wrepper .text-area .right {
+    width: 100%;
+    padding: 25px;
+  }
+  .Business-wrepper .text-area .right .learn2 {
+    margin-top: 14px;
+    padding: 7px 8px;
+    font-size: 15px;
+  }
+  #client .client-logo {
+    gap: 10px;
+    grid-template-columns: auto auto auto auto;
+  }
+  #client .client-logo .client-logo-box {
+    width: auto;
+    height: auto;
+    background: cadetblue;
+    filter: grayscale(100%);
+  }
+  footer .footer-wrepper {
+    display: block;
+  }
+  footer .footer-wrepper .ftr-box {
+    width: 100%;
+  }
+  footer .footer-wrepper .right {
+    width: 100%;
+  }
+  footer .footer-wrepper .ftrright {
+    display: block;
+  }
+  footer .Quick {
+    margin: 20px 0;
+  }
+  footer .icon i {
+    font-size: 16px;
+    width: 35px;
+  }
+  footer .bacftr h4 {
+    padding: 10px 0;
+    font-size: 15px;
+  }
+}
+@media (min-width: 767px) and (max-width: 992px)  {
+  
+ .nav-item a {
+    font-size: 16px;
+    margin: 0px 11px 0 7px;
+}
+  #benner .banner-wrepper {
+    display: block;
+    padding: 8rem 0 5rem;
+  }
+  #benner .banner-wrepper .left {
+    max-width: 100%;
+  }
+  #benner .banner-wrepper .left h1 {
+    font-size: 45px;
+    margin: 0 0 24px;
+  }
+  #benner .banner-wrepper .left h4 {
+    font-size: 27px;
+    margin: 0 0 17px;
+  }
+  #benner .banner-wrepper .left p {
+    font-size: 20px;
+    margin: 0px 0 17px;
+    font-weight: 600;
+  }
+  #benner .banner-wrepper .left .btn-prim {
+    padding: 12px 22px;
+    font-size: 19px;
+}
+  #benner .banner-wrepper .right img {
+    width: 100%;
+    margin-top: 20px;
+  }
+  .elevate-wrepper {
+    display: block;
+  }
+  .elevate-wrepper .left {
+    width: 100%;
+  }
+  .elevate-wrepper .left h3 {
+    font-size: 25px;
+    padding: 0px;
+  }
+  .elevate-wrepper .left p {
+    font-size: 15px;
+    padding: 0px;
+  }
+  .elevate-wrepper .left .item {
+    grid-template-columns: auto auto;
+  }
+  .elevate-wrepper .left .btn-prim {
+    padding: 8px 5px;
+    font-size: 17px;
+    margin: 25px 0;
+  }
+  .elevate-wrepper .right img {
+    width: 100%;
+  }
+  .Empowering-wrepper {
+    display: block;
+  }
+  .Empowering-wrepper .left {
+    width: 100%;
+  }
+  .Empowering-wrepper .left img {
+    width: 100%;
+  }
+  .Empowering-wrepper .left .text-atea {
+    top: 8rem;
+    padding: 32px;
+  }
+  .Empowering-wrepper .right {
+    width: 100%;
+    padding: 20px 10px;
+  }
+  .Empowering-wrepper .right .box-item {
+    grid-template-columns: auto auto;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(1) {
+    border-bottom: 1px solid white;
+    border-right: 1px solid white;
+  }
+
+  .Empowering-wrepper .right .box-item .box-area:nth-child(2) {
+    border-left: 1px solid white;
+    border-bottom: 1px solid white;
+    border-right: none;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(3) {
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+    border-right: 1px solid white;
+    border-left: none;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(4) {
+    border-top: 1px solid white;
+    border-left: 1px solid white;
+    border-right: none;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(5) {
+    border-top: 1px solid white;
+    border-left: none;
+    border-right: 1px solid white;
+  }
+  .Empowering-wrepper .right .box-item .box-area:nth-child(6) {
+    border-top: 1px solid white;
+    border-left: 1px solid white;
+    text-align: center;
+  }
+  .heading-area h2 {
+    font-size: 25px;
+    margin: 0 0 13px;
+  }
+  #Services .Services-wrepper .box-area {
+    grid-template-columns: auto auto;
+  }
+  #talkNumbers .talkNumbers-wrepper {
+    display: block;
+  }
+  #talkNumbers .talkNumbers-wrepper .left {
+    width: 100%;
+    padding: 20px 14px;
+  }
+  #talkNumbers .talkNumbers-wrepper .left h3 {
+    font-size: 31px;
+  }
+  #talkNumbers .talkNumbers-wrepper .left h4 {
+    font-size: 18px;
+  }
+  #talkNumbers .talkNumbers-wrepper .left p {
+    font-size: 15px;
+    margin: 0 0 16px;
+  }
+  .talkNumbers-wrepper .left .chack-count {
+    display: flex;
+  }
+  #talkNumbers .talkNumbers-wrepper .left .chack-count .chack-box .chack {
+    padding:0;
+}
+  #talkNumbers .talkNumbers-wrepper .right {
+    padding: 50px;
+    width: 100%;
+  }
+  #talkNumbers .talkNumbers-wrepper .right h3 {
+    font-size: 35px;
+    margin: 27px 0;
+  }
+  #talkNumbers .talkNumbers-wrepper .right h6 {
+    font-size: 15px;
+  }
+  .Testimonial-wrepper .terminal-box {
+    grid-template-columns: auto auto;
+  }
+  .form-column-wrepper {
+    display: block;
+    align-items: center;
+    gap: 0px;
+    padding: 0px;
+    padding: 30px;
+  }
+   .form-column-wrepper form{
+    display: block;
+   }
+  .form-column-wrepper .left {
+    width: 100%;
+  }
+  .form-column-wrepper .left form {
+    background: #e60000;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px black;
+  }
+  .form-column-wrepper .left .capcha-area .captcha #chapcha {
+    background: white;
+    width: 150px;
+    font-size: 20px;
+  }
+  .form-column-wrepper .left .capcha-area .captcha-inp label {
+    font-size: 20px;
+  }
+  .form-column-wrepper .left .capcha-area .captcha-inp input {
+    padding: 11px 8px;
+    font-size: 15px;
+    margin-left: 6px;
+    width: 100%;
+  }
+  .form-column-wrepper .left .btn-prim {
+    padding: 15px 0;
+    font-size: 17px;
+  }
+  .form-column-wrepper .right {
+    width: 100%;
+    padding: 30px 0;
+  }
+  
+  .form-column-wrepper .right h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+  }
+  .form-column-wrepper .right p {
+    font-size: 16px;
+    font-weight: 600;
+  }
+  #Blog .Blog-wrepper .item-wrepper {
+    grid-template-columns: auto;
+  }
+  #Blog .Blog-wrepper .left .box-item p {
+    font-size: 16px;
+  }
+  #Blog .Blog-wrepper .right {
+    display: grid;
+  }
+  .business {
+    padding: 18px 0;
+  }
+  .heading-area h2 {
+    font-size: 30px;
+  }
+  .Business-wrepper .text-area {
+    display: block;
+  }
+  .Business-wrepper .text-area .left {
+    width: 100%;
+  }
+  .text-area .left .dropdown .btn-secondary {
+    padding: 12px 0;
+    width: 100%;
+    font-size: 23px;
+  }
+  .Business-wrepper .text-area .right {
+    width: 100%;
+    padding: 60px;
+  }
+  .Business-wrepper .text-area .right .learn2 {
+    margin-top: 14px;
+    padding: 7px 8px;
+    font-size: 15px;
+  }
+  #client .client-logo {
+    gap: 10px;
+    grid-template-columns: auto auto auto auto;
+  }
+  #client .client-logo .client-logo-box {
+    width: auto;
+    height: auto;
+    background: cadetblue;
+    filter: grayscale(100%);
+  }
+  footer .footer-wrepper {
+    display: block;
+  }
+  footer .footer-wrepper .ftr-box {
+    width: 100%;
+  }
+  footer .footer-wrepper .right {
+    width: 100%;
+  }
+  footer .footer-wrepper .ftrright {
+    display: flex;
+  }
+  footer .Quick {
+    margin: 20px 0;
+  }
+  footer .icon i {
+    font-size: 20px;
+    width: 50px;
+  }
+  footer .bacftr h4 {
+    padding: 10px 0;
+    font-size: 25px;
+  }
+}
+@media (min-width: 993px) and (max-width: 1100px)  {
+  
+ .nav-item a {
+    font-size: 16px;
+    margin: 0px 11px 0 7px;
+}
+#benner .banner-wrepper .left h1 {
+    font-size: 50px;
+}
+  .elevate-wrepper {
+    display: block;
+  }
+  .elevate-wrepper .left {
+    width: 100%;
+  }
+  .elevate-wrepper .left h3 {
+    font-size: 36px;
+    padding: 0px;
+  }
+  .elevate-wrepper .left p {
+    font-size: 20px;
+    padding: 0px;
+  }
+  .elevate-wrepper .left .item {
+    grid-template-columns: auto auto;
+  }
+  .elevate-wrepper .left .btn-prim {
+    padding: 8px 5px;
+    font-size: 17px;
+    margin: 25px 0;
+  }
+  .elevate-wrepper .right img {
+    width: 100%;
+  }
+  .Empowering-wrepper {
+    display: block;
+  }
+  .Empowering-wrepper .left {
+    width: 100%;
+  }
+  .Empowering-wrepper .left img {
+    width: 100%;
+  }
+  .Empowering-wrepper .left .text-atea {
+    top: 8rem;
+    padding: 110px;
+  }
+  .Empowering-wrepper .left .text-atea h3 {
+    font-size: 48px;
+}
+.Empowering-wrepper .left .text-atea h6 {
+    font-size: 25px;
+}
+  .Empowering-wrepper .right {
+    width: 100%;
+    padding: 20px 10px;
+  }
+  .Empowering-wrepper .right .box-item {
+    grid-template-columns: auto auto auto;
+  }
+  
+  .heading-area h2 {
+    font-size: 25px;
+    margin: 0 0 13px;
+  }
+  #Services .Services-wrepper .box-area {
+    grid-template-columns: auto auto;
+  }
+  #talkNumbers .talkNumbers-wrepper {
+    display: flex;
+  }
+  #talkNumbers .talkNumbers-wrepper .left {
+    width: 100%;
+    padding: 45px 12px;
+  }
+  #talkNumbers .talkNumbers-wrepper .left h3 {
+    font-size: 31px;
+  }
+  #talkNumbers .talkNumbers-wrepper .left h4 {
+    font-size: 18px;
+  }
+  #talkNumbers .talkNumbers-wrepper .left p {
+    font-size: 15px;
+    margin: 0 0 16px;
+  }
+  .talkNumbers-wrepper .left .chack-count {
+    display: flex;
+  }
+  #talkNumbers .talkNumbers-wrepper .left .chack-count .chack-box .chack {
+    padding:0;
+}
+  #talkNumbers .talkNumbers-wrepper .right {
+    padding: 50px;
+    width: 100%;
+  }
+  #talkNumbers .talkNumbers-wrepper .right h3 {
+    font-size: 35px;
+    margin: 27px 0;
+  }
+  #talkNumbers .talkNumbers-wrepper .right h6 {
+    font-size: 15px;
+  }
+  .Testimonial-wrepper .terminal-box {
+    grid-template-columns: auto auto auto;
+  }
+  .form-column-wrepper {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0px;
+    padding: 30px;
+  }
+   .form-column-wrepper form{
+    display: block;
+   }
+  .form-column-wrepper .left {
+    width: 100%;
+  }
+  .form-column-wrepper .left form {
+    background: #e60000;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px black;
+  }
+  .form-column-wrepper .left .capcha-area .captcha #chapcha {
+    background: white;
+    width: 150px;
+    font-size: 20px;
+  }
+  .form-column-wrepper .left .capcha-area .captcha-inp label {
+    font-size: 20px;
+  }
+  .form-column-wrepper .left .capcha-area .captcha-inp input {
+    padding: 11px 8px;
+    font-size: 15px;
+    margin-left: 6px;
+    width: 100%;
+  }
+  .form-column-wrepper .left .btn-prim {
+    padding: 15px 0;
+    font-size: 17px;
+  }
+  .form-column-wrepper .right {
+    width: 100%;
+    padding: 30px 0;
+  }
+  
+  .form-column-wrepper .right h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+  }
+  .form-column-wrepper .right p {
+    font-size: 16px;
+    font-weight: 600;
+  }
+  #Blog .Blog-wrepper .item-wrepper {
+    grid-template-columns: auto auto;
+  }
+  #Blog .Blog-wrepper .left .box-item p {
+    font-size: 16px;
+  }
+  #Blog .Blog-wrepper .right {
+    display: grid;
+  }
+  .business {
+    padding: 18px 0;
+  }
+  .heading-area h2 {
+    font-size: 30px;
+  }
+  .Business-wrepper .text-area {
+    display: flex;
+    gap: 20px;
+  }
+  .Business-wrepper .text-area .left {
+    width: 100%;
+  }
+  .text-area .left .dropdown .btn-secondary {
+    padding: 14px 10px;
+    width: 100%;
+    font-size: 23px;
+  }
+  .Business-wrepper .text-area .right {
+    width: 100%;
+    padding: 60px;
+  }
+  .Business-wrepper .text-area .right .learn2 {
+    margin-top: 14px;
+    padding: 7px 8px;
+    font-size: 15px;
+  }
+  #client .client-logo {
+    gap: 10px;
+    grid-template-columns: auto auto auto auto auto auto auto;
+  }
+  #client .client-logo .client-logo-box {
+    width: auto;
+    height: auto;
+    background: cadetblue;
+    filter: grayscale(100%);
+  }
+  footer .footer-wrepper {
+    display: flex;
+  }
+  footer .footer-wrepper .ftr-box {
+    width: 50%;
+  }
+  footer .footer-wrepper .right {
+    width: 100%;
+  }
+  footer .footer-wrepper .ftrright {
+    display: flex;
+  }
+  footer .Quick {
+    margin: 20px 0;
+  }
+  footer .icon i {
+    font-size: 20px;
+    width: 50px;
+  }
+  footer .bacftr h4 {
+    padding: 10px 0;
+    font-size: 25px;
+  }
+}
